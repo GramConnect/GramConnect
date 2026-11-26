@@ -1,0 +1,272 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GramConnect — Notice Details</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'info': '#0369A1',
+        'on-info': '#FFFFFF',
+        'info-container': '#E0F2FE',
+        'on-info-container': '#0C4A6E',
+        'light-primary': '#005235',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1B6B4A',
+        'light-on-primary-container': '#9CE9BF',
+        'light-secondary': '#496455',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#C8E7D3',
+        'light-on-secondary-container': '#1B3628',
+        'light-tertiary': '#753134',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#92484A',
+        'light-on-tertiary-container': '#FFCCCC',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7FAF5',
+        'light-on-background': '#181D1A',
+        'light-surface': '#F7FAF5',
+        'light-surface-dim': '#D7DBD6',
+        'light-surface-bright': '#F7FAF5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F5EF',
+        'light-surface-container': '#EBEFEA',
+        'light-surface-container-high': '#E6E9E4',
+        'light-surface-container-highest': '#E0E3DE',
+        'light-on-surface': '#181D1A',
+        'light-surface-variant': '#DBE5DC',
+        'light-on-surface-variant': '#3F4943',
+        'light-outline': '#6F7A72',
+        'light-outline-variant': '#BFC9C0',
+        'light-inverse-surface': '#2D312E',
+        'light-inverse-on-surface': '#EEF2ED',
+        'light-inverse-primary': '#8AD6AE',
+        'dark-primary': '#8AD6AE',
+        'dark-on-primary': '#003823',
+        'dark-primary-container': '#1B6B4A',
+        'dark-on-primary-container': '#9CE9BF',
+        'dark-secondary': '#AFCEBA',
+        'dark-on-secondary': '#1B3628',
+        'dark-secondary-container': '#344F40',
+        'dark-on-secondary-container': '#CBEAD6',
+        'dark-tertiary': '#FFB3B3',
+        'dark-on-tertiary': '#581B1F',
+        'dark-tertiary-container': '#92484A',
+        'dark-on-tertiary-container': '#FFCCCC',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101412',
+        'dark-on-background': '#E0E3DE',
+        'dark-surface': '#101412',
+        'dark-surface-dim': '#101412',
+        'dark-surface-bright': '#363A37',
+        'dark-surface-container-lowest': '#0B0F0D',
+        'dark-surface-container-low': '#181D1A',
+        'dark-surface-container': '#1C211E',
+        'dark-surface-container-high': '#272B28',
+        'dark-surface-container-highest': '#323633',
+        'dark-on-surface': '#E0E3DE',
+        'dark-surface-variant': '#3F4943',
+        'dark-on-surface-variant': '#BFC9C0',
+        'dark-outline': '#89938B',
+        'dark-outline-variant': '#3F4943',
+        'dark-inverse-surface': '#E0E3DE',
+        'dark-inverse-on-surface': '#2D312E',
+        'dark-inverse-primary': '#1B6B4A',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Afacad Flux"', 'sans-serif'],
+        'headline': ['"Afacad Flux"', 'sans-serif'],
+        'title': ['"Afacad Flux"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['19px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['15px', { lineHeight: '20px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@400..700&amp;family=Instrument+Sans:wght@400..700&amp;family=Spline+Sans+Mono:wght@400..700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[884px] max-w-md mx-auto bg-light-surface flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+    <!-- Contextual Detail Header -->
+    <header class="sticky top-0 z-20 bg-light-surface-container-lowest border-b border-light-outline-variant px-4 py-3 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-2">
+        <a href="../03-resident-home/ResidentHome.html" aria-label="Back to home" class="inline-flex items-center justify-center w-12 h-12 rounded-full hover:bg-light-surface-container-low text-light-on-surface">
+          <span class="material-symbols-outlined text-[24px]" aria-hidden="true">arrow_back</span>
+        </a>
+        <h1 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Notice Details</h1>
+      </div>
+      <button type="button" class="inline-flex items-center gap-1.5 min-h-[44px] px-3.5 py-2 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-label text-label-md hover:bg-light-surface-container">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">share</span>
+        <span data-design-text-token="label-md">Share</span>
+      </button>
+    </header>
+
+    <main class="flex-1 px-4 py-5 pb-24 flex flex-col gap-5">
+      <!-- Emergency Warning Banner -->
+      <section class="bg-light-error-container border border-light-error/30 rounded-lg p-4 flex items-start gap-3">
+        <span class="material-symbols-outlined text-[24px] text-light-error shrink-0 mt-0.5" aria-hidden="true">warning</span>
+        <div class="flex flex-col gap-0.5">
+          <span class="font-title text-title-md text-light-on-error-container" data-design-text-token="title-md">Emergency Public Alert</span>
+          <p class="font-body text-body-md text-light-on-error-container" data-design-text-token="body-md">Please read carefully and share with neighbours who may not have a smartphone.</p>
+        </div>
+      </section>
+
+      <!-- Main Notice Content Card -->
+      <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-5 shadow-sm flex flex-col gap-4">
+        <div class="flex items-center justify-between gap-2 flex-wrap">
+          <div class="flex items-center gap-2">
+            <span class="px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md" data-design-text-token="label-md">Emergency</span>
+            <span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-light-error text-light-on-error font-label text-label-md" data-design-text-token="label-md">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">warning</span>
+              High Priority
+            </span>
+          </div>
+        </div>
+
+        <h2 class="font-headline text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+          Heavy Rainfall &amp; Low-Lying Area Alert
+        </h2>
+
+        <!-- Verified Panchayat Seal -->
+        <div class="bg-success-container/70 border border-success/20 rounded-md p-3 flex items-center gap-2.5">
+          <span class="material-symbols-outlined text-[22px] text-success shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">verified</span>
+          <div class="flex flex-col">
+            <span class="font-label text-label-md text-on-success-container" data-design-text-token="label-md">Verified by Sundarpur Gram Panchayat</span>
+            <span class="font-label text-label-sm text-on-success-container" data-design-text-token="label-sm">Sehore Block • Bhopal District</span>
+          </div>
+        </div>
+
+        <!-- Full Notice Description -->
+        <div class="flex flex-col gap-3 pt-1">
+          <p class="font-body text-body-lg text-light-on-surface text-pretty" data-design-text-token="body-lg">
+            Due to continuous heavy rainfall in the upper catchment area since last night, water levels in the village stream are rising rapidly.
+          </p>
+          <p class="font-body text-body-lg text-light-on-surface text-pretty" data-design-text-token="body-lg">
+            Residents of Rampur and neighbouring wards are advised not to cross the river culvert road today. Livestock should be moved to higher ground before evening.
+          </p>
+          <p class="font-body text-body-lg text-light-on-surface text-pretty" data-design-text-token="body-lg">
+            An emergency shelter with drinking water and first-aid support is open at the Sundarpur Panchayat Bhawan. For urgent help, contact Panchayat Secretary Sunita Devi.
+          </p>
+        </div>
+
+        <!-- Metadata Grid -->
+        <dl class="grid grid-cols-2 gap-3 pt-4 border-t border-light-outline-variant">
+          <div class="bg-light-surface-container-low rounded-md p-3 flex flex-col gap-0.5">
+            <dt class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Published on</dt>
+            <dd class="font-label text-label-md text-light-on-surface tabular-nums" data-design-text-token="label-md">22 Nov 2026, 8:15 AM</dd>
+          </div>
+          <div class="bg-light-surface-container-low rounded-md p-3 flex flex-col gap-0.5">
+            <dt class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Valid until</dt>
+            <dd class="font-label text-label-md text-light-on-surface tabular-nums" data-design-text-token="label-md">24 Nov 2026, 6:00 PM</dd>
+          </div>
+          <div class="col-span-2 bg-light-surface-container-low rounded-md p-3 flex items-center justify-between gap-2">
+            <div class="flex flex-col gap-0.5">
+              <dt class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Delivery status</dt>
+              <dd class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Sent via App Notification &amp; SMS</dd>
+            </div>
+            <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">sms</span>
+          </div>
+        </dl>
+      </article>
+    </main>
+
+    <!-- Shared Resident Bottom Navigation -->
+    <nav aria-label="Resident navigation" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-md z-30 h-20 bg-light-surface-container-lowest border-t border-light-outline-variant grid grid-cols-4 items-center px-2">
+      <a href="../03-resident-home/ResidentHome.html" class="flex flex-col items-center justify-center gap-1 min-h-[48px] text-light-on-surface-variant hover:text-light-on-surface">
+        <span class="px-4 py-1 rounded-full flex items-center justify-center">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">home</span>
+        </span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Home</span>
+      </a>
+      <a href="../04-notice-categories/NoticeCategories.html" class="flex flex-col items-center justify-center gap-1 min-h-[48px] text-light-on-surface-variant hover:text-light-on-surface">
+        <span class="px-4 py-1 rounded-full flex items-center justify-center">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">grid_view</span>
+        </span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Categories</span>
+      </a>
+      <a href="../06-notifications/Notifications.html" class="flex flex-col items-center justify-center gap-1 min-h-[48px] text-light-on-surface-variant hover:text-light-on-surface">
+        <span class="px-4 py-1 rounded-full flex items-center justify-center">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">notifications</span>
+        </span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Notifications</span>
+      </a>
+      <a href="../07-resident-profile/ResidentProfile.html" class="flex flex-col items-center justify-center gap-1 min-h-[48px] text-light-on-surface-variant hover:text-light-on-surface">
+        <span class="px-4 py-1 rounded-full flex items-center justify-center">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">person</span>
+        </span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Profile</span>
+      </a>
+    </nav>
+  </div>
+
+
+</body></html>

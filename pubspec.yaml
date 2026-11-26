@@ -1,0 +1,38 @@
+name: gramconnect
+description: An offline community digital notice board demo for residents and Gram Panchayats.
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  intl: ^0.20.3
+  material_ui: ^1.1.0
+  path_provider: ^2.1.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/fonts/AfacadFlux-OFL.txt
+    - assets/fonts/InstrumentSans-OFL.txt
+    - assets/fonts/SplineSansMono-OFL.txt
+  fonts:
+    - family: Afacad Flux
+      fonts:
+        - asset: assets/fonts/AfacadFlux.ttf
+    - family: Instrument Sans
+      fonts:
+        - asset: assets/fonts/InstrumentSans.ttf
+    - family: Spline Sans Mono
+      fonts:
+        - asset: assets/fonts/SplineSansMono.ttf
